@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>No Skip Club — Дисциплина или заплати</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Impact&family=Anton&display=swap');
+        body { font-family: system-ui, -apple-system, sans-serif; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://picsum.photos/id/1015/1920/1080');
+            background-size: cover;
+            background-position: center;
+        }
+        .logo-circle {
+            max-width: 280px;
+            margin: 0 auto 2rem;
+        }
+        .goggins { font-family: 'Impact', sans-serif; }
+        .section-title { font-family: 'Anton', sans-serif; }
+    </style>
+</head>
+<body class="bg-zinc-950 text-white">
+    <!-- NAV -->
+    <nav class="fixed top-0 w-full bg-black/90 backdrop-blur-md z-50 border-b border-red-900">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <img src="logo.png" alt="No Skip Club" class="w-12 h-12">
+                <span class="text-2xl font-bold tracking-tighter">NO SKIP CLUB</span>
+            </div>
+            <a href="#join" onclick="document.getElementById('cta-section').scrollIntoView({ behavior: 'smooth' })" 
+               class="bg-red-600 hover:bg-red-700 px-8 py-3 rounded-xl font-bold transition-all active:scale-95">
+                ВСТУПИТЬ СЕЙЧАС
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="inline-flex items-center gap-2 bg-red-900/50 px-6 py-2 rounded-full mb-6 text-sm tracking-widest">
+                <i class="fas fa-fire"></i> БЕСПЛАТНО НАВСЕГДА · ПЛАТИШЬ ТОЛЬКО ЗА СЛАБОСТЬ
+            </div>
+            <h1 class="text-6xl md:text-7xl font-black goggins leading-none mb-6">
+                ТРЕНИРУЙСЯ БЕСПЛАТНО.<br>ПРОПУСТИЛ — ЗАПЛАТИЛ
+            </h1>
+            <p class="text-xl md:text-2xl max-w-2xl mx-auto mb-10 text-zinc-300">
+                Полные программы, калории, созвоны и поддержка — <span class="text-emerald-400 font-bold">бесплатно</span>.<br>
+                Ты платишь <span class="line-through opacity-50">только</span> за каждый пропуск.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#join" onclick="document.getElementById('cta-section').scrollIntoView({ behavior: 'smooth' })" 
+                   class="bg-red-600 hover:bg-red-700 text-2xl font-bold px-12 py-6 rounded-2xl transition-all active:scale-95 flex items-center justify-center gap-3">
+                    <i class="fas fa-dumbbell"></i> НАЧАТЬ СЕГОДНЯ
+                </a>
+                <a href="https://t.me/" target="_blank" 
+                   class="border border-white/50 hover:bg-white/10 text-2xl font-bold px-12 py-6 rounded-2xl transition-all flex items-center justify-center gap-3">
+                    <i class="fab fa-telegram"></i> TELEGRAM КАНАЛ
+                </a>
+            </div>
+            <div class="mt-16 flex justify-center gap-12 text-sm">
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-emerald-400">0 ₽</div>
+                    <div class="text-zinc-400">для дисциплинированных</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-red-400">500 ₽</div>
+                    <div class="text-zinc-400">цена одного пропуска</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MECHANICS -->
+    <section class="py-24 bg-zinc-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="section-title text-5xl font-bold text-center mb-4">КАК ЭТО РАБОТАЕТ</h2>
+            <p class="text-center text-xl text-zinc-400 mb-16 max-w-md mx-auto">Никаких подписок. Только твоё слово и цена за предательство самого себя.</p>
+            
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="bg-zinc-800 p-8 rounded-3xl border border-red-900/30 hover:border-red-600 transition-all group">
+                    <div class="text-red-500 text-5xl font-black mb-6">01</div>
+                    <h3 class="text-2xl font-bold mb-3">Ставишь цель</h3>
+                    <p class="text-zinc-400">Выбираешь программу: похудение, масса, сила или выносливость. Получаешь готовый план + КБЖУ.</p>
+                </div>
+                <div class="bg-zinc-800 p-8 rounded-3xl border border-red-900/30 hover:border-red-600 transition-all group">
+                    <div class="text-red-500 text-5xl font-black mb-6">02</div>
+                    <h3 class="text-2xl font-bold mb-3">Заключаешь договор</h3>
+                    <p class="text-zinc-400">Принимаешь правила. Один пропуск = 500 ₽ / 3000 ₸. Честно и без предоплаты.</p>
+                </div>
+                <div class="bg-zinc-800 p-8 rounded-3xl border border-red-900/30 hover:border-red-600 transition-all group">
+                    <div class="text-red-500 text-5xl font-black mb-6">03</div>
+                    <h3 class="text-2xl font-bold mb-3">Делаешь или платишь</h3>
+                    <p class="text-zinc-400">Отмечаешь тренировки. Сделал — бесплатно. Промолчал — деньги списываются автоматически.</p>
+                </div>
+                <div class="bg-zinc-800 p-8 rounded-3xl border border-red-900/30 hover:border-red-600 transition-all group">
+                    <div class="text-red-500 text-5xl font-black mb-6">04</div>
+                    <h3 class="text-2xl font-bold mb-3">Становишься зверем</h3>
+                    <p class="text-zinc-400">Дисциплина входит в привычку. Ты сильнее. Голос Гоггинса в голове не замолкает.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHAT'S INCLUDED -->
+    <section class="py-24 bg-black">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="section-title text-5xl font-bold text-center mb-4">ВСЁ ВКЛЮЧЕНО. БЕСПЛАТНО.</h2>
+            <p class="text-center text-zinc-400 mb-16">Мы не урезаем контент. Ты получаешь максимум с первого дня.</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-zinc-900 p-8 rounded-3xl">
+                    <div class="w-14 h-14 bg-red-600/20 rounded-2xl flex items-center justify-center text-3xl mb-6">🏋️</div>
+                    <h3 class="text-2xl font-bold mb-2">Программы тренировок</h3>
+                    <p class="text-zinc-400">Сплиты, домашние и зал, видео-техника каждого упражнения.</p>
+                    <div class="text-emerald-400 font-bold mt-6">0 ₽</div>
+                </div>
+                <div class="bg-zinc-900 p-8 rounded-3xl">
+                    <div class="w-14 h-14 bg-red-600/20 rounded-2xl flex items-center justify-center text-3xl mb-6">🥗</div>
+                    <h3 class="text-2xl font-bold mb-2">Расчёт КБЖУ</h3>
+                    <p class="text-zinc-400">Индивидуальный план питания под твою цель.</p>
+                    <div class="text-emerald-400 font-bold mt-6">0 ₽</div>
+                </div>
+                <div class="bg-zinc-900 p-8 rounded-3xl">
+                    <div class="w-14 h-14 bg-red-600/20 rounded-2xl flex items-center justify-center text-3xl mb-6">📞</div>
+                    <h3 class="text-2xl font-bold mb-2">Еженедельные созвоны</h3>
+                    <p class="text-zinc-400">Групповые + личные. Контроль, разбор ошибок, пинки.</p>
+                    <div class="text-emerald-400 font-bold mt-6">0 ₽</div>
+                </div>
+                <div class="bg-zinc-900 p-8 rounded-3xl">
+                    <div class="w-14 h-14 bg-red-600/20 rounded-2xl flex items-center justify-center text-3xl mb-6">💬</div>
+                    <h3 class="text-2xl font-bold mb-2">Поддержка 24/7</h3>
+                    <p class="text-zinc-400">Чат сообщества. Не дадим тебе сломаться.</p>
+                    <div class="text-emerald-400 font-bold mt-6">0 ₽</div>
+                </div>
+                <div class="bg-zinc-900 p-8 rounded-3xl">
+                    <div class="w-14 h-14 bg-red-600/20 rounded-2xl flex items-center justify-center text-3xl mb-6">📈</div>
+                    <h3 class="text-2xl font-bold mb-2">Трекинг прогресса</h3>
+                    <p class="text-zinc-400">Вес, объёмы, фото, рекорды.</p>
+                    <div class="text-emerald-400 font-bold mt-6">0 ₽</div>
+                </div>
+                <div class="bg-zinc-900 p-8 rounded-3xl">
+                    <div class="w-14 h-14 bg-red-600/20 rounded-2xl flex items-center justify-center text-3xl mb-6">⏰</div>
+                    <h3 class="text-2xl font-bold mb-2">Контроль дисциплины</h3>
+                    <p class="text-zinc-400">Напоминания. Пропуск без отметки = штраф.</p>
+                    <div class="text-emerald-400 font-bold mt-6">0 ₽</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section class="py-24 bg-zinc-900 border-t border-b border-red-900/30">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="section-title text-5xl font-bold text-center mb-4">СКОЛЬКО СТОИТ ТВОЯ ЛЕНЬ?</h2>
+            <p class="text-center text-zinc-400 mb-12">Передвинь ползунок и посмотри правду в глаза</p>
+            
+            <div class="bg-zinc-800 rounded-3xl p-12">
+                <div class="mb-10">
+                    <label class="block text-sm uppercase tracking-widest mb-4">Количество пропусков в месяц</label>
+                    <input type="range" id="skips" min="0" max="12" value="3" 
+                           class="w-full accent-red-600" oninput="updateCalc()">
+                    <div class="flex justify-between text-sm text-zinc-400 mt-2">
+                        <span>0</span><span>12</span>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <div class="text-6xl font-black mb-2" id="total">1500</div>
+                    <div class="text-red-400 text-xl">₽ — цена твоей слабости</div>
+                    <div id="message" class="mt-8 text-emerald-400 font-medium"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MANIFEST -->
+    <section class="py-24 bg-black text-center">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-6xl mb-8">🔥</div>
+            <blockquote class="text-3xl font-light italic leading-tight">
+                «Ты не остановишься, когда устанешь.<br>Ты остановишься, когда дойдёшь до конца.»
+            </blockquote>
+            <p class="mt-8 text-zinc-400">— David Goggins / No Skip Club</p>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-24 bg-zinc-900">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="section-title text-5xl font-bold text-center mb-16">ЧАСТЫЕ ВОПРОСЫ</h2>
+            
+            <div class="space-y-6">
+                <details class="bg-zinc-800 p-8 rounded-3xl group">
+                    <summary class="text-xl font-semibold cursor-pointer flex justify-between items-center">Это реально бесплатно?</summary>
+                    <p class="mt-6 text-zinc-400">Да. Всё кроме штрафов за пропуски — бесплатно навсегда.</p>
+                </details>
+                <details class="bg-zinc-800 p-8 rounded-3xl group">
+                    <summary class="text-xl font-semibold cursor-pointer flex justify-between items-center">Что считается пропуском?</summary>
+                    <p class="mt-6 text-zinc-400">Не отметил тренировку в течение 24 часов без уважительной причины.</p>
+                </details>
+                <details class="bg-zinc-800 p-8 rounded-3xl group">
+                    <summary class="text-xl font-semibold cursor-pointer flex justify-between items-center">Можно перенести?</summary>
+                    <p class="mt-6 text-zinc-400">Да, до 24 часов бесплатно.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section id="cta-section" class="py-32 bg-gradient-to-b from-black to-zinc-950 text-center">
+        <div class="max-w-2xl mx-auto px-6">
+            <h2 class="text-6xl font-black mb-8">ХВАТИТ ОБЕЩАТЬ СЕБЕ.</h2>
+            <p class="text-2xl mb-12 text-zinc-300">Поставь реальную цену своему слову прямо сейчас.</p>
+            <a href="https://t.me/" target="_blank" 
+               class="inline-flex items-center gap-4 bg-red-600 hover:bg-red-700 text-3xl font-black px-16 py-8 rounded-3xl transition-all active:scale-95">
+                ПРИСОЕДИНИТЬСЯ К КЛУБУ <span class="text-4xl">→</span>
+            </a>
+            <p class="mt-8 text-sm text-zinc-500">Первая тренировка уже ждёт в Telegram</p>
+        </div>
+    </section>
+
+    <footer class="bg-black py-12 border-t border-zinc-800 text-center text-sm text-zinc-500">
+        <p>No Skip Club © 2026 • Дисциплина или заплати</p>
+    </footer>
+
+    <script>
+        function updateCalc() {
+            const skips = parseInt(document.getElementById('skips').value);
+            const total = skips * 500;
+            document.getElementById('total').textContent = total;
+            
+            const msg = document.getElementById('message');
+            if (skips === 0) {
+                msg.innerHTML = '💪 Ты — машина. 0 ₽';
+                msg.className = 'mt-8 text-emerald-400 font-medium';
+            } else if (skips <= 3) {
+                msg.innerHTML = 'Неплохо, но можно лучше';
+            } else {
+                msg.innerHTML = 'Сколько ещё будешь себя обманывать?';
+                msg.className = 'mt-8 text-red-400 font-medium';
+            }
+        }
+        
+        // Initial calc
+        window.onload = updateCalc;
+    </script>
+</body>
+</html>
